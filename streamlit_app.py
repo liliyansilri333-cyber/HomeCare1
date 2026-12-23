@@ -1,6 +1,3 @@
-
-!pip -q install gradio pandas
-
 import sqlite3
 import pandas as pd
 import gradio as gr
